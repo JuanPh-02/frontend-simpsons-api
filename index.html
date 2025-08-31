@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Simpsons</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" style="color: white;" href="/">Frontend Simpsons API</a>
+
+            <div class="d-flex gap-2 align-item-center">
+                <input type="search" class="form-control form-control-dark" placeholder="Buscar personaje..."
+                    aria-label="Buscar">
+                <button type="button" class="btn btn-primary">Buscar</button>
+                <button type="button" class="btn btn-outline-light me-2">Limpiar</button>
+            </div>
+
+
+        </div>
+    </nav>
+
+    <!-- SECCION PERSONAJES -->
+    <main>
+        <div id="grid"></div>
+
+        <div class="d-flex justify-content-between mt-5">
+            <button id="btnAnterior" type="button" class="btn btn-secondary">Anterior</button>
+            <span id="etiquetaPagina">Página 1</span>
+            <button id="btnSiguiente" type="button" class="btn btn-secondary">Siguiente</button>
+        </div>
+    </main>
+
+
+    <!-- PLANTILLA TARJETA DE PERSONAJE -->
+    <template id="tarjetaPersonaje">
+
+        <div class="card" style="width: 18rem;">
+            <img id="imagenPersonaje" src="..." class="card-img-top " alt="FotoPersonaje">
+            <div class="card-body">
+                <h5 id="nombrePersonaje" class="card-title"></h5>
+                <p id="ocupacionPersonaje"></p>
+                <p id="edadPersonaje"></p>
+                <p id="frasePersonaje"></p>
+            </div>
+        </div>
+
+    </template>
+
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
